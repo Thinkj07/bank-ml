@@ -8,7 +8,7 @@ Dự đoán khách hàng có đăng ký tiền gửi kỳ hạn hay không (bi�
 |---|---|---|
 | Nguyễn Đình Khang | 2052519 | Phần D: Gradient Boosting, feature selection, MLP, so sánh mô hình |
 | Nguyễn Tuấn Huy | 2311223 | Phần B: Logistic Regression, SVM |
-| [điền họ tên] | [điền MSSV] | Phần A: dữ liệu và tiền xử lý |
+| Nguyễn Đức Thịnh | 2313284 | Phần A: dữ liệu và tiền xử lý |
 | [điền họ tên] | [điền MSSV] | Phần C: Random Forest |
 
 ## Kết quả chính
